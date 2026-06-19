@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://muttheela.github.io/portal-500lotteryofficial-com-2/sitemap.xml

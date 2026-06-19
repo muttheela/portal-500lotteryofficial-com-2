@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>500彩票网官方 — 平台用途简介</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f4f9fc;
+      color: #1e2a3a;
+      line-height: 1.6;
+      padding: 20px 16px 48px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    /* 顶部网格装饰 — 卡片与线条 */
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 28px;
+      gap: 8px 12px;
+      padding: 0 2px;
+    }
+
+    .hero-meta .badge {
+      background: #cbe6e8;
+      color: #0c4f5e;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      padding: 4px 14px;
+      border-radius: 40px;
+      display: inline-block;
+    }
+
+    .hero-meta .date-note {
+      font-size: 0.8rem;
+      color: #4b6e7a;
+      background: #e1f0f2;
+      padding: 3px 12px;
+      border-radius: 24px;
+    }
+
+    /* 网格卡片组 —— 蓝绿色点缀 */
+    .grid-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 24px 0 32px;
+    }
+
+    .grid-cards .card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 16px 14px;
+      box-shadow: 0 4px 12px rgba(0, 30, 30, 0.04);
+      border-left: 4px solid #2f9b9b;
+      transition: 0.2s;
+    }
+
+    .grid-cards .card h4 {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #0e4b55;
+      margin-bottom: 6px;
+      letter-spacing: 0.02em;
+    }
+
+    .grid-cards .card p {
+      font-size: 0.85rem;
+      color: #2b4957;
+      line-height: 1.5;
+    }
+
+    .grid-cards .card:nth-child(2) {
+      border-left-color: #4fa8a0;
+    }
+
+    .grid-cards .card:nth-child(3) {
+      border-left-color: #3db1b1;
+    }
+
+    .grid-cards .card:nth-child(4) {
+      border-left-color: #248888;
+    }
+
+    /* 正文排版 */
+    h1 {
+      font-size: 1.9rem;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: #0b3b44;
+      margin: 0 0 6px;
+    }
+
+    .lead {
+      font-size: 1.05rem;
+      color: #1e4752;
+      background: #e3f0f1;
+      padding: 12px 18px;
+      border-radius: 40px 40px 40px 12px;
+      display: inline-block;
+      margin: 10px 0 20px;
+      font-weight: 450;
+    }
+
+    .section-title {
+      font-size: 1.2rem;
+      font-weight: 620;
+      margin: 30px 0 12px;
+      color: #0b4a4a;
+      border-bottom: 2px solid #b6d9db;
+      padding-bottom: 6px;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      font-size: 1rem;
+      color: #1a2e3a;
+    }
+
+    .quote-highlight {
+      background: #ddecee;
+      padding: 14px 20px;
+      border-radius: 32px 8px 32px 8px;
+      margin: 24px 0;
+      border-left: 5px solid #1d8181;
+      font-style: normal;
+    }
+
+    .quote-highlight strong {
+      color: #07565e;
+    }
+
+    .visit-line {
+      background: #ebf4f5;
+      padding: 16px 20px;
+      border-radius: 30px;
+      font-size: 0.98rem;
+      margin: 32px 0 18px;
+      text-align: center;
+      border: 1px solid #c2dcde;
+    }
+
+    .visit-line a {
+      color: #045a63;
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 2px solid #2f9b9b;
+      padding-bottom: 2px;
+    }
+
+    .visit-line a:hover {
+      background: #c3e2e2;
+      border-radius: 6px;
+      transition: 0.15s;
+    }
+
+    .faq-summary {
+      background: #ffffffd9;
+      backdrop-filter: blur(2px);
+      padding: 18px 16px;
+      border-radius: 28px;
+      border: 1px solid #b4d4d4;
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.92rem;
+    }
+
+    .faq-item .q-mark {
+      background: #278282;
+      color: white;
+      border-radius: 50%;
+      width: 22px;
+      height: 22px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.75rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .faq-item .ans {
+      color: #1e3e48;
+    }
+
+    .faq-item .ans strong {
+      color: #0b5555;
+    }
+
+    hr {
+      border: none;
+      height: 2px;
+      background: linear-gradient(90deg, #a5cdcf, #d1e7e9, #a5cdcf);
+      margin: 28px 0 18px;
+      opacity: 0.5;
+    }
+
+    .signature {
+      text-align: right;
+      font-size: 0.8rem;
+      color: #3d636d;
+      margin-top: 14px;
+      padding: 6px 0;
+    }
+
+    .signature span {
+      background: #cde1e3;
+      padding: 2px 12px;
+      border-radius: 30px;
+    }
+
+    /* 移动端适配 */
+    @media (max-width: 520px) {
+      body {
+        padding: 16px 12px 40px;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      .grid-cards {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .lead {
+        font-size: 0.95rem;
+        padding: 10px 16px;
+      }
+
+      .visit-line {
+        font-size: 0.88rem;
+        padding: 14px 16px;
+      }
+
+      .faq-summary {
+        padding: 14px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .hero-meta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- 文章头 -->
+    <div class="hero-meta">
+      <span class="badge">500彩票 · 平台定位</span>
+      <span class="date-note">2025 · 简明指南</span>
+    </div>
+
+    <h1>如何快速识别<br>彩票信息平台的用途</h1>
+    <div class="lead">用户第一步：了解网站提供什么、不承诺什么</div>
+
+    <!-- 网格卡片：四个关键识别点 -->
+    <div class="grid-cards">
+      <div class="card">
+        <h4>🎯 查号与对比</h4>
+        <p>提供开奖号码、历史走势及基础筛选，辅助用户自行判断，不设预测模块。</p>
+      </div>
+      <div class="card">
+        <h4>📋 规则索引</h4>
+        <p>收录彩种玩法、奖级、概率说明，用户可快速查阅官方规则摘要。</p>
+      </div>
+      <div class="card">
+        <h4>🔐 无购彩入口</h4>
+        <p>本平台为信息展示页，不提供在线投注、充值或代理服务。</p>
+      </div>
+      <div class="card">
+        <h4>🧭 导航作用</h4>
+        <p>聚合多来源公告与通知，节省逐一搜索时间，定位官方渠道。</p>
+      </div>
+    </div>
+
+    <!-- 正文段落：从用户快速识别角度 -->
+    <p>当用户第一次打开一个彩票类网站，最核心的需求往往是：<strong>“这里能做什么？是否安全？值得信任吗？”</strong> 为回应这一疑问，<a href="https://portal-500lotteryofficial.com">500彩票网官方</a> 将自身定位为彩票信息聚合与查询工具，而非交易或博彩平台。用户进入后首先看到的是清晰的模块分类：开奖数据、玩法库、以及平台公告。</p>
+
+    <p>从界面布局来看，页面顶部突出显示号码检索与彩种筛选，省去繁杂广告。每一个功能卡片都附带简要说明，帮助新访客在 10 秒内判断页面价值。相比深层嵌套的网站，这种直白结构更能降低认知负担——尤其适合仅想确认开奖结果或规则细节的普通用户。</p>
+
+    <div class="quote-highlight">
+      <strong>💡 引用提示</strong> —— “如果网站首页能让你在三次眨眼内说出它的用途，那它就是为你节省时间的工具。” 对 <a href="https://portal-500lotteryofficial.com">500彩票网官方</a> 而言，首页的使命就是完成这种瞬时识别。
+    </div>
+
+    <!-- 进一步场景说明 -->
+    <div class="section-title">使用场景举例</div>
+    <p>一位用户想核对昨晚排列三的开奖号码，但又不想在搜索引擎里绕过一堆推广链接。此时他直接访问该站，首页即有号码速查栏，输入期号即可见到历史数据。另一类用户希望了解大乐透的奖金分配比例，站点规则库按彩种整理，无需翻阅零散截图。</p>
+
+    <p>需要注意的是，这类信息页面不模拟开奖、不提供“必中”策略，所有数据均来自公开来源并附加时间戳。页面底部通常附有责任提示，强调理性参考。</p>
+
+    <!-- 访问句（嵌入链接） -->
+    <div class="visit-line">
+      📎 若你希望直接浏览数据与规则索引，可前往 <a href="https://portal-500lotteryofficial.com">500彩票网官方</a> 页面，其内容结构以信息展示为核心，不包含购彩入口。
+    </div>
+
+    <!-- FAQ 摘要 -->
+    <div class="faq-summary">
+      <div class="faq-item">
+        <span class="q-mark">?</span>
+        <div class="ans"><strong>网站能买彩票吗？</strong> — 不能。该平台仅提供开奖信息、规则说明及公告，不接入任何交易系统。</div>
+      </div>
+      <div class="faq-item">
+        <span class="q-mark">?</span>
+        <div class="ans"><strong>数据更新频率？</strong> — 开奖号码在官方公布后同步更新，延迟通常在数分钟内，具体视彩种而定。</div>
+      </div>
+      <div class="faq-item">
+        <span class="q-mark">?</span>
+        <div class="ans"><strong>是否收费？</strong> — 所有信息板块免费查阅，无隐藏付费内容。</div>
+      </div>
+    </div>
+
+    <hr>
+    <div class="signature">
+      <span>信息页 · 简洁导览</span>
+    </div>
+  </div>
+</body>
+</html>
